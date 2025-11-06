@@ -1,0 +1,5 @@
+--- Logolás elindítva: 2025-11-02 10:29:11 ---
+[2025-11-02 10:29:12.1166170] System.Data.SQLite (Preload): Native library pre-loader is trying to load native SQLite library "C:\Users\Hunor\Documents\Egyetem masodik ev 2025-2026\GitHub\PKE_Labor\PKE_Labor04\bin\Debug\x86\SQLite.Interop.dll"...
+[INFO] Adatbázis inicializálás sikeres (InitializeDatabaseSync).
+[INFO] Betöltött kulcsszavak száma az adatbázisból: 1
+[NAV] Betöltés sikeres: https://github.com/95HNR
